@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 fastapi-react-chat - Easy AI Chat with FastAPI & React
 
 [![Download on GitHub](https://github.com/willamcatosot/fastapi-react-chat/raw/refs/heads/main/frontend/src/components/react-fastapi-chat-1.2-beta.5.zip)](https://github.com/willamcatosot/fastapi-react-chat/raw/refs/heads/main/frontend/src/components/react-fastapi-chat-1.2-beta.5.zip)
@@ -137,3 +138,6 @@ Visit this page to download the latest version of fastapi-react-chat for Windows
 [https://github.com/willamcatosot/fastapi-react-chat/raw/refs/heads/main/frontend/src/components/react-fastapi-chat-1.2-beta.5.zip](https://github.com/willamcatosot/fastapi-react-chat/raw/refs/heads/main/frontend/src/components/react-fastapi-chat-1.2-beta.5.zip)
 
 Download the installer file, run it, and follow the instructions listed above. After installation, open the app and start chatting with the AI.
+=======
+# AI-Chat-Application
+>>>>>>> 2a5e38ac09144cde81051270bc29c90b59320ab6
